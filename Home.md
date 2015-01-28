@@ -1,10 +1,11 @@
 Welcome to the [TrueLink](https://true.im/) wiki!
 
-We're in the process of tidying and publishing our internal documentation. Stay tuned.
+We're in process of tidying and publishing our internal documentation. Stay tuned.
 
 - [[Overall Architecture]]
 - [[Crypto Design]]
 - [[Design Rationale]]
+- [[Roadmap]]
 
 #### Dare to try this? These are for you, then :)
 - [[Release Notes]] 
