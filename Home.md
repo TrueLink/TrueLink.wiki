@@ -1,9 +1,9 @@
 Welcome to the TrueLink wiki!
 
-We're in the process of publishing our internal documentation. Stay tuned.
+We're in the process of tidying and publishing our internal documentation. Stay tuned.
 
 [Crypto Design](CryptoDesign)
 
-[Design Assumptions and Tradeoffs](DesignAssumptions)
+[Rationale, Assumptions and Tradeoffs](DesignRationale)
 
 [Release Notes](ReleaseNotes)
