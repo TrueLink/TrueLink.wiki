@@ -4,21 +4,21 @@ Got tired of spam? Worried of strangers? Hackers?
 
 Lots of people try to take the trust and joy out of the Internet:
 
-- Spammers flood here and there, wasting your time and distracting you from important emails
-- Jerks and trolls roam around the social networks and disrupt the meaningful conversations
-- Fraudsters and cheaters try to get your precious dollar from you, especially if you're a freelancer or run a business of some kind
+- **Spammers** flood here and there, wasting your time and distracting you from important emails
+- Jerks and **trolls** roam around the social networks and disrupt the meaningful conversations
+- **Fraudsters** and cheaters try to get your precious dollar from you, especially if you're a freelancer or run a business of some kind
 - Hackers (the bad ones)
-- Oppressive Governments
+- **Oppressive Governments** (think China, Egypt)
 Let's fight them. Together.
 
 We're developing a decentralised instant messaging platform that aims to bring trust back to the Internet.
 
-- Encryption for your data, your messages and your contacts
-- Unique, hard-to-abuse reputation system
-- Resilient, reliable peer-to-peer communications
+- **Encryption** for your data, your messages and your contacts
+- Unique, hard-to-abuse **reputation system**
+- Resilient, reliable **peer-to-peer communications**
 - Fight spammers - not with CAPTCHA's, but with trust
-- A choice between being known and popular or being private, down to the completely anonymous communications
-- Local micro-communities, united around relevant shared interests
+- A **choice** between being known and popular or being private, down to the completely anonymous communications
+- Local **micro-communities**, united around relevant shared interests
 - Open source software
 - Extensions, gateways and APIs
 - And all these things work together.
