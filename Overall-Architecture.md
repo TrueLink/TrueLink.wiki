@@ -14,7 +14,7 @@
 
 ### Voice Channels
 
-# Messenger Application
+# Messenger
 
 ## Profiles
 
@@ -27,3 +27,10 @@
 ## Gateways
 
 # Reputation System
+
+# Websites and Wikis
+
+## Resource Locators
+
+## Event Reconciliation
+
