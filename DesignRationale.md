@@ -11,5 +11,5 @@ At some point, we'll probably switch to generating JS for some more sane languag
 #### Q: But I heard browser cryptography is insecure!  
 A: Indeed, it is. We will release desktop/mobile apps to improve this situation. Also, don't forget about accessibility - it's very important to be able to quickly get new members onboard. Just remember to convert them to proper apps when possible.
 
-Q: ...  
-A: ...
+#### Q: P2P on mobile devices? Really? Think about the battery life! Where will my messages end up if I go offline?
+A: It's pretty easy to write a thin client to P2P node, or to make a "supernode" which will accept messages for you, but the opposite (decentralizing client-server architecture) is next to impossible. So, yes, there will be thin, lightweight clients. Just not yet :)
