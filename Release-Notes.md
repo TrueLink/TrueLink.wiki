@@ -1,5 +1,8 @@
 # Release Notes
 
+**R15.01.28:**
+- Disable Desktop Notifications and sounds in Safari because they crash webbrowser (#1)
+
 **R15.01.27:** 
 - Website!
 - Source code released  
