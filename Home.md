@@ -2,8 +2,12 @@ Welcome to the TrueLink wiki!
 
 We're in the process of tidying and publishing our internal documentation. Stay tuned.
 
+[User Manual](Manual)
+
 [Crypto Design](CryptoDesign)
 
 [Rationale, Assumptions and Tradeoffs](DesignRationale)
 
 [Release Notes](ReleaseNotes)
+
+Contact: [oleksandr@tvori.info](mailto:oleksandr@tvori.info)
