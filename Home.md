@@ -10,4 +10,5 @@ We're in the process of tidying and publishing our internal documentation. Stay 
 
 [Release Notes](ReleaseNotes)
 
-Contact: [oleksandr@tvori.info](mailto:oleksandr@tvori.info)
+Contact: [oleksandr@tvori.info](mailto:oleksandr@tvori.info)  
+Mailing list: [Subscribe](http://eepurl.com/bcEs1T)
