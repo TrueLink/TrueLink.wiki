@@ -9,7 +9,7 @@ We're in process of tidying and publishing our internal documentation. Stay tune
 
 #### Dare to try this? These are for you, then :)
 - [[Release Notes]] 
-- [User Manual](Manual)
+- [[User Manual]]
 
 Contact: [oleksandr@tvori.info](mailto:oleksandr@tvori.info)  
 Mailing list: [Subscribe](http://eepurl.com/bcEs1T)
