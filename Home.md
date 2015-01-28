@@ -8,7 +8,7 @@ We're in process of tidying and publishing our internal documentation. Stay tune
 - [[Roadmap]]
 
 #### Dare to try this? These are for you, then :)
-- [[Release Notes]] 
+- [Release Notes](ReleaseNotes) 
 - [[User Manual]]
 
 Contact: [oleksandr@tvori.info](mailto:oleksandr@tvori.info)  
