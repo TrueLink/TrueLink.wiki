@@ -1,4 +1,4 @@
-Welcome to the TrueLink wiki!
+Welcome to the [TrueLink](https://true.im/) wiki!
 
 We're in the process of tidying and publishing our internal documentation. Stay tuned.
 
