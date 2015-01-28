@@ -6,7 +6,7 @@ We're in the process of tidying and publishing our internal documentation. Stay 
 
 [Crypto Design](CryptoDesign)
 
-[Rationale, Assumptions and Tradeoffs](DesignRationale)
+[Rationale, Assumptions and Tradeoffs](Design Rationale)
 
 [Release Notes](ReleaseNotes)
 
