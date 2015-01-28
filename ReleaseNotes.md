@@ -5,7 +5,7 @@
 
 **R15.01.27:** 
 - Website!
-- Source code released  
+- Web-app source code released  
 - UI improvements.
 - Sync partially working. 
 - Only anonymous accounts work.
