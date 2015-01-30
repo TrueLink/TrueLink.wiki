@@ -32,7 +32,7 @@ Precondition: `A` already has secure channels to `B`, `C`, `D`.
 Participants send messages of the form `{IV, AES({OTS[i], Message, AID}, RCK)}`.
 
 Participants listen to the channel, decrypt the messages, extract `AID`,
-verify that the One-time Signature `OTS` can be traced to the particular `ID` and that the OTS has not been repeated.
+verify that the [One-time Signature `OTS`](Replay Attack Protection) can be traced to the particular `ID` and that the OTS has not been repeated.
 
 Unverifiable messages must be ignored.
 Repeated OTS means the message had been forged, participants' device has been stolen, cloned, or is running a non-compliant implementation.  
