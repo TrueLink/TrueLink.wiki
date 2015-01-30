@@ -24,8 +24,8 @@ Precondition: `A` already has secure channels to `B`, `C`, `D`.
 
 2.1.1. `A` creates a `participant profile` (generates `RC`, `TC`, `CPK` and `ESK`), and a permanent `GroupID` using a secure RNG.  
 2.1.2. `A` begins listening to messages on `RC`.  
-2.1.3. `A` creates the Chat Snapshot that consists of the GroupID, one participant - itself, and metadata like the chat room name; and sends it to `B`, `C`, `D` over pre-existing channels.
-2.1.4. `A` creates the first OTS chain and publishes it to `TC` signed by `CPK`. Any subsequent [OTS chains](Replay Attack Protection) must reference some other OTC chain by this participant.
+2.1.3. `A` creates the Chat Snapshot that consists of the GroupID, one participant - itself, and metadata like the chat room name; and sends it to `B`, `C`, `D` over pre-existing channels.  
+2.1.4. `A` creates the first OTS chain and publishes it to `TC` signed by `CPK`. Any subsequent [OTS chains](Replay Attack Protection) must reference some other OTC chain by this participant.  
 
 ### 2.2. Group Join
 
