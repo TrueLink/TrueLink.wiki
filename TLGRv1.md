@@ -1,4 +1,4 @@
-[DEPRECATED]: Superseded by TLGRv3
+[DEPRECATED]: Superseded by [[TLGRv3]]
 
 # TrueLink GRoup Chat Protocol, Version 1
 
