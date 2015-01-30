@@ -4,9 +4,7 @@
 
 ### Node Discovery and Rendezvous
 
-### Routing
-
-#### NATs and Firewalls
+- [[Message Transort]] 
 
 ### Broadcast groups
 
