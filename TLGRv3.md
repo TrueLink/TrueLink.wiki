@@ -42,7 +42,7 @@ Note that for a given snapshot, each participant may join zero or many times; th
 *2.3.2.* Store received Snapshot, noting the source from which it was received;   
 *2.3.2.* Determine which users shall be ultimately present in the combined participant list;  
 *2.3.3.* For each participant in the new list: Compare the combined participant list with the list last received from that participant, and   
-*2.3.3.1.* if there's any difference - send the combined list to `RC` for that participant, encrypted with its `CPK`, signed by our `CPK`.    
+*2.3.3.1.* If there's any difference - send the combined list to `RC` for that participant, encrypted with its `CPK`, signed by our `CPK`.    
 *2.3.4.* If the participants' `TC` has changed, subscribe to the new TC. Key revocation is handled separately.    
 
 ### 2.4. Message Send and Receive
