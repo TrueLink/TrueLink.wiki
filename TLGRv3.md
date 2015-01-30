@@ -93,19 +93,19 @@ Here we need to distinguish participant (user owning a set of devices) and the d
 2.10.1.2. Within each participant, each OTS is associated with the device UUID. This information is private.  
 2.10.1.3. For any message to be sent via `TC`, including `CPK change`, we select one of the available OTS assigned to this device at random, and sign the message.  
 2.10.1.4. To prevent disclosing the number of the devices and usage patterns, OTS can be reassigned (delegated) from one device to another; this happens out-of-band (via the synchronization mechanism). Delegation info should include new owning device ID, OTS itself and the OTS position.  
-2.10.1.5. Additional chains are announced via the message `ht` signed by old OTS chain.
+2.10.1.5. Additional chains are announced via the message `ht` signed by old OTS chain.  
 
 2.10.2. Multiple GJP - Join  
 2.10.2.1. Fist device executes regular procedure 2.2.  
 2.10.2.2. Subsequent devices receive OTS chains and `CPK` from the first devices during synchronization, and don't execute procedure 2.2.  
 
-2.10.3. Multiple GJP - Rekey
-2.11.3.1. `CPK change` may be performed by any device; however other devices must be eventually informed about that, or they will lost the ability to keep up with Group Refresh messages.
-2.11.3.2. `ESK change` is performed by each device separately, for each OTS chain it owns.
+2.10.3. Multiple GJP - Rekey  
+2.11.3.1. `CPK change` may be performed by any device; however other devices must be eventually informed about that, or they will lost the ability to keep up with Group Refresh messages.  
+2.11.3.2. `ESK change` is performed by each device separately, for each OTS chain it owns.  
 
 ### 2.11. Miscellaneous
-2.11.1. `AID` collisions are resolved via looking up OTS in all matching participants.
-2.11.2. This protocol is idempotent. However, reordering and retrying failed messages is currently underspecified.
+2.11.1. `AID` collisions are resolved via looking up OTS in all matching participants.  
+2.11.2. This protocol is idempotent. However, reordering and retrying failed messages is currently underspecified.  
 
 `TW-2014-77745df0-2701-4af2-b2aa-3ef9a82319e6`
 `TW-2015-4d2faf26-30c5-403c-9efb-d93cc968f84d`
