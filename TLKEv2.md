@@ -39,7 +39,8 @@ Let the `AB` channelId be bytes `0..2` of `channelId1`, `BA` - bytes `3..5` corr
 - if Bob's public key is available, then they may be simply sent there.
 
 ## Implementation details:
-- `AES(X, key) = {IV, Encrypt_AES256_CBC({protocolVersion, stepNumber, X}, key, IV)`. After decryption, implementation must verify protocolVersion and stepNumber, and ignore the message if they don't match
+- `AES(X, key) = {IV, Encrypt_AES256_CBC({protocolVersion, stepNumber, X}, key, IV)`. After decryption, implementation must verify protocolVersion and stepNumber, and ignore the message if they don't match.
+ - Should switch to AES_GCM probably
 - `KDF(x, i) = SHA256({byte i, x})`
 - protocolVersion is defined as `0x20`
 - stepNumber is encoded as 1 byte
