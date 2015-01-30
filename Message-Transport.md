@@ -4,4 +4,7 @@
 
 # High-traffic Stage
 
-[[Routing Algorithm]]
+### Routing
+
+#### NATs and Firewalls
+
