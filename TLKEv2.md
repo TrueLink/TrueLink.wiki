@@ -25,11 +25,18 @@ Let the `AB` channelId be bytes `0..2` of `channelId1`, `BA` - bytes `3..5` corr
 
 16. Alice generates 512 bits of `rnd1` and sends `AES(rnd1, key[4])` over channel `AB` to Bob, Bob accepts and decrypts.
 17. Alice and Bob compute `channelId2 = SHA256(key[5])` and `RCK = HMAC256(rnd1, key[6])`
+18. When Bob believes the validators match, Alice and Bob exchange [OTS chains](Replay Attack Protection).
+19. After OTS exchange has been completed, the [[TLEC]] is ready to use.
 
 ## Notes:
 - DH parameters may be hardcoded or sent in Step 7 directly or as index in well-known table. Parameters must be verified when not hardcoded.
 - KDF(x, i) can use different functions for different i
 - All KDF must be irreversible
+
+## Protocol is intentionally asymmetric so that
+- More savvy user may guide the newbie one to enter codes
+- Both codes may be transmitted via one-way channel (e.g. QR code->camera)
+- if Bob's public key is available, then they may be simply sent there.
 
 ## Implementation details:
 - `AES(X, key) = {IV, Encrypt_AES256_CBC({protocolVersion, stepNumber, X}, key, IV)`. After decryption, implementation must verify protocolVersion and stepNumber, and ignore the message if they don't match
