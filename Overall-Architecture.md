@@ -4,7 +4,7 @@
 
 ### Node Discovery and Rendezvous
 
-- [[Message Transort]] 
+- [[Message Transport]] 
 
 ### Broadcast groups
 
@@ -21,6 +21,7 @@
 ## Synchronization
 
 ## Anonymity
+- Identities and TLKE invites are to be announced using [Dissent](http://dedis.cs.yale.edu/2010/anon/) or some other implementation of DC network
 
 ## Gateways
 
