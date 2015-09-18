@@ -1,5 +1,7 @@
 # TrueLink Key Exchange, Version 2
 
+[DEPRECATED]: Superseded by [[TLKEv2.1]]
+
 ## Participants: Alice, Bob, Mallory
 
 1. Alice and Bob agree to set up a channel, Alice opts to "generate codes", Bob to "enter codes"
@@ -71,6 +73,7 @@ When the assumptions are met, protocol provides confidentiality of `RCK` and `ke
 
 - Spam Bob with `InvitePackage`s pretending to be Alice (Denial of Service)
 - `aesKey1` is NOT confidential, therefore Mallory may spam Alice and Bob with innocent-looking packets until after Step 9, which may cause the protocol to abort, if the implementation cannot properly reject such a packet (Denial of Service).  
+- Without hash commitment, Mallory can re-run an instance of the TLKE from Alice side offline, delaying release of dhB until the validation hashes match those obtained on Bob side.
 
 Both attacks can be mitigated by transmitting `InvitePackage` over reasonably secure channel (e.g. Bob scans `InvitePackage` as QR code from Alice's screen)
 
