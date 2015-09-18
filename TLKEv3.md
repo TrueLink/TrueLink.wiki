@@ -3,7 +3,7 @@
 ## Participants: Alice, Bob, Mallory
 
 1. Alice and Bob agree to set up a channel, Alice opts to "generate codes", Bob to "enter codes"
-2. Alice generates secret parameter `sA`, computes public parameter `qA` (as per Curve25519)
+2. Alice generates ECDH secret parameter `sA`, computes public parameter `qA` (as per Curve25519)
 3. Alice generates `seed` and computes `aesKey1 = KDF(seed, 1)`, `channelId1 = KDF(seed, 2)`  
 Let the `AB` channelId be bytes `0..2` of `channelId1`, `BA` - bytes `3..5` correspondingly.
 4. Alice starts listening to the messages at `BA` channel.
@@ -39,6 +39,7 @@ Let the `AB` channelId be bytes `0..2` of `channelId1`, `BA` - bytes `3..5` corr
 - if Bob's public key is available, then they may be simply sent there (using ECIES or similar scheme).
 
 ## Implementation details:
+- For the ECDH, we use Curve25519 as described by djb
 - `AES(X, key) = {IV, Encrypt_AES256_CBC({protocolVersion, stepNumber, X}, key, IV)`. After decryption, implementation must verify protocolVersion and stepNumber, and ignore the message if they don't match.
  - Should switch to AES_GCM probably
 - `KDF(x, i) = SHA256({byte i, x})`
